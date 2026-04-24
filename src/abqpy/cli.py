@@ -56,7 +56,7 @@ class AbqpyCLI(AbqpyCLIBase):
     @property
     def misc(self) -> Self:
         """Miscellaneous commands for backward compatibility."""
-        return self
+        pass
 
     def cae(
         self,
@@ -222,141 +222,139 @@ class AbqpyCLI(AbqpyCLIBase):
         scratch : str, optional
             The name of the directory used for scratch files.
         """
-        # Execute command
-        return self.abaqus("optimization", task=task, job=job, cpus=cpus, gpus=gpus, memory=memory,
-                           interactive=interactive, globalmodel=globalmodel, scratch=scratch)  # fmt: skip
+        pass
 
     def help(self, *args, **options):
-        return self.abaqus("help", *args, **options)
+        pass
 
     def information(self, *args, **options):
-        return self.abaqus("information", *args, **options)
+        pass
 
     def whereami(self, *args, **options):
-        return self.abaqus("whereami", *args, **options)
+        pass
 
     def cse(self, *args, **options):
-        return self.abaqus("cse", *args, **options)
+        pass
 
     def cosimulation(self, *args, **options):
-        return self.abaqus("cosimulation", *args, **options)
+        pass
 
     def fmu(self, *args, **options):
-        return self.abaqus("fmu", *args, **options)
+        pass
 
     def script(self, *args, **options):
-        return self.abaqus("script", *args, **options)
+        pass
 
     def doc(self, *args, **options):
-        return self.abaqus("doc", *args, **options)
+        pass
 
     def licensing(self, *args, **options):
-        return self.abaqus("licensing", *args, **options)
+        pass
 
     def ascfil(self, *args, **options):
-        return self.abaqus("ascfil", *args, **options)
+        pass
 
     def append(self, *args, **options):
         return self.abaqus("append", *args, **options)
 
     def findkeyword(self, *args, **options):
-        return self.abaqus("findkeyword", *args, **options)
+        pass
 
     def fetch(self, *args, **options):
-        return self.abaqus("fetch", *args, **options)
+        pass
 
     def make(self, *args, **options):
-        return self.abaqus("make", *args, **options)
+        pass
 
     def upgrade(self, *args, **options):
-        return self.abaqus("upgrade", *args, **options)
+        pass
 
     def sim_version(self, *args, **options):
-        return self.abaqus("sim_version", *args, **options)
+        pass
 
     def odb2sim(self, *args, **options):
-        return self.abaqus("odb2sim", *args, **options)
+        pass
 
     def odbreport(self, *args, **options):
-        return self.abaqus("odbReport", *args, **options)
+        pass
 
     def restartjoin(self, *args, **options):
-        return self.abaqus("restartjoin", *args, **options)
+        pass
 
     def substructurecombine(self, *args, **options):
-        return self.abaqus("substructurecombine", *args, **options)
+        pass
 
     def substructurerecover(self, *args, **options):
-        return self.abaqus("substructurerecover", *args, **options)
+        pass
 
     def odbcombine(self, *args, **options):
-        return self.abaqus("odbcombine", *args, **options)
+        pass
 
     def networkDBConnector(self, *args, **options):
-        return self.abaqus("networkDBConnector", *args, **options)
+        pass
 
     def emloads(self, *args, **options):
-        return self.abaqus("emloads", *args, **options)
+        pass
 
     def mtxasm(self, *args, **options):
-        return self.abaqus("mtxasm", *args, **options)
+        pass
 
     def fromnastran(self, *args, **options):
-        return self.abaqus("fromnastran", *args, **options)
+        pass
 
     def tonastran(self, *args, **options):
-        return self.abaqus("tonastran", *args, **options)
+        pass
 
     def fromansys(self, *args, **options):
-        return self.abaqus("fromansys", *args, **options)
+        pass
 
     def frompamcrash(self, *args, **options):
-        return self.abaqus("frompamcrash", *args, **options)
+        pass
 
     def fromradioss(self, *args, **options):
-        return self.abaqus("fromradioss", *args, **options)
+        pass
 
     def toOutput2(self, *args, **options):
-        return self.abaqus("toOutput2", *args, **options)
+        pass
 
     def fromdyna(self, *args, **options):
-        return self.abaqus("fromdyna", *args, **options)
+        pass
 
     def tozaero(self, *args, **options):
-        return self.abaqus("tozaero", *args, **options)
+        pass
 
     def adams(self, *args, **options):
-        return self.abaqus("adams", *args, **options)
+        pass
 
     def tosimpack(self, *args, **options):
-        return self.abaqus("tosimpack", *args, **options)
+        pass
 
     def fromsimpack(self, *args, **options):
-        return self.abaqus("fromsimpack", *args, **options)
+        pass
 
     def toexcite(self, *args, **options):
-        return self.abaqus("toexcite", *args, **options)
+        pass
 
     def moldflow(self, *args, **options):
-        return self.abaqus("moldflow", *args, **options)
+        pass
 
     def encrypt(self, *args, **options):
-        return self.abaqus("encrypt", *args, **options)
+        pass
 
     def decrypt(self, *args, **options):
-        return self.abaqus("decrypt", *args, **options)
+        pass
 
     def suspend(self, *args, **options):
-        return self.abaqus("suspend", *args, **options)
+        pass
 
     def resume(self, *args, **options):
-        return self.abaqus("resume", *args, **options)
+        pass
 
     def terminate(self, *args, **options):
-        return self.abaqus("terminate", *args, **options)
+        pass
 
     def sysVerify(self, *args, **options):
-        return self.abaqus("sysVerify", *args, **options)
+        pass
 
 
 #: The abqpy command line interface, use this object to run abqpy commands from the python scripts

@@ -9,10 +9,7 @@ from pydantic import BaseModel
 
 class CompatibleBaseModel(BaseModel):
     def model_dump(self, **kwargs) -> dict[str, Any]:
-        try:
-            return super().model_dump(**kwargs)
-        except AttributeError:
-            return super().dict(**kwargs)
+        pass
 
 
 class AbaqusCAEConfig(CompatibleBaseModel):
